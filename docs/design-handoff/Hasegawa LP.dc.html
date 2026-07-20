@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700;800&family=Noto+Serif+JP:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #ffffff; color:#16292b; }
+  a { color: #2b86a0; text-decoration: none; }
+  a:hover { opacity: .82; }
+  ::selection { background:#9bd64755; }
+  @keyframes floatY { 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-14px); } }
+  @keyframes floatY2 { 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(10px); } }
+  @keyframes drift { 0%,100%{ transform: translate(0,0); } 50%{ transform: translate(-10px,-8px); } }
+</style>
+</helmet>
+
+<div style="font-family:'Zen Kaku Gothic New',sans-serif; overflow-x:hidden;">
+
+  <!-- ===== NAV ===== -->
+  <header style="position:sticky; top:0; z-index:60; height:78px; display:flex; align-items:center; justify-content:space-between; padding:0 clamp(24px,5vw,64px); background:#ffffffde; backdrop-filter:blur(10px); border-bottom:1px solid #eef3f2;">
+    <a href="#top" style="display:flex; align-items:center; gap:12px;">
+      <div style="position:relative; width:28px; height:28px;">
+        <div style="position:absolute; width:19px; height:19px; border-radius:5px; background:#9bd647; top:0; left:0;"></div>
+        <div style="position:absolute; width:19px; height:19px; border-radius:5px; background:#6fcfeb; bottom:0; right:0; mix-blend-mode:multiply;"></div>
+      </div>
+      <div>
+        <div style="font-family:'Shippori Mincho B1',serif; font-size:18px; font-weight:700; color:#1b2a2c; letter-spacing:.06em;">長谷川開発</div>
+        <div style="font-family:'Cormorant Garamond',serif; font-size:9.5px; letter-spacing:.34em; color:#8aa; text-transform:uppercase;">Hasegawa Dev</div>
+      </div>
+    </a>
+    <nav style="display:flex; align-items:center; gap:clamp(16px,2.4vw,34px); font-size:13.5px; color:#3a4a4a;">
+      <a href="#service">サービス</a>
+      <a href="#contact" style="border:1px solid #7cb518; color:#5f8a12; padding:9px 20px; border-radius:3px; font-size:12.5px;">お問い合わせ</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO (1a) ===== -->
+  <section id="top" style="position:relative; width:100%; height:760px; background:radial-gradient(120% 120% at 78% 18%, #f3fbf6 0%, #ffffff 42%, #f4fafc 100%); overflow:hidden;">
+    <div style="position:absolute; inset:0; background-image:linear-gradient(#1b2a2c07 1px,transparent 1px),linear-gradient(90deg,#1b2a2c07 1px,transparent 1px); background-size:44px 44px;"></div>
+
+    <div style="position:absolute; right:-90px; top:90px; width:620px; height:540px; perspective:1700px; z-index:5;">
+      <div style="position:absolute; inset:0; transform-style:preserve-3d; transform:rotateY(-24deg) rotateX(9deg) rotate(-2deg);">
+        <div style="position:absolute; left:120px; top:180px; width:420px; height:280px; border-radius:14px; background:linear-gradient(135deg,#6fcfeb33,#9bd64722); border:1px solid #6fcfeb55; transform:translateZ(-120px); box-shadow:0 40px 60px -30px #38a6c455;"></div>
+        <div style="position:absolute; left:80px; top:120px; width:440px; height:300px; border-radius:14px; background:linear-gradient(135deg,#9bd64733,#6fcfeb22); border:1px solid #9bd64766; transform:translateZ(-40px); box-shadow:0 40px 60px -30px #7cb51844; animation:floatY2 7s ease-in-out infinite;"></div>
+        <div style="position:absolute; left:40px; top:56px; width:470px; height:330px; border-radius:16px; background:#ffffff; border:1px solid #ffffff; transform:translateZ(80px); box-shadow:0 60px 90px -40px rgba(40,80,90,.5); overflow:hidden; animation:floatY 8s ease-in-out infinite;">
+          <div style="height:40px; display:flex; align-items:center; gap:7px; padding:0 16px; border-bottom:1px solid #eef3f2; background:#fbfdfc;">
+            <span style="width:9px;height:9px;border-radius:50%;background:#ff8f8f;"></span>
+            <span style="width:9px;height:9px;border-radius:50%;background:#ffd36f;"></span>
+            <span style="width:9px;height:9px;border-radius:50%;background:#9bd647;"></span>
+            <div style="margin-left:14px; flex:1; height:20px; border-radius:11px; background:#eef3f2; display:flex; align-items:center; padding:0 12px; gap:7px;">
+              <span style="width:8px;height:8px;border-radius:2px;border:1.5px solid #9bd647;"></span>
+              <span style="font-family:'Cormorant Garamond',serif; font-size:11px; color:#9ab; letter-spacing:.04em;">hasegawa.dev</span>
+            </div>
+          </div>
+          <!-- mini site: header -->
+          <div style="height:34px; display:flex; align-items:center; justify-content:space-between; padding:0 16px; border-bottom:1px solid #f1f6f4;">
+            <div style="display:flex; align-items:center; gap:6px;">
+              <span style="position:relative; width:12px; height:12px; display:inline-block;"><span style="position:absolute; width:8px;height:8px;border-radius:2px;background:#9bd647;top:0;left:0;"></span><span style="position:absolute; width:8px;height:8px;border-radius:2px;background:#6fcfeb;bottom:0;right:0;mix-blend-mode:multiply;"></span></span>
+              <span style="font-family:'Shippori Mincho B1',serif; font-size:9px; color:#1b2a2c;">長谷川開発</span>
+            </div>
+            <div style="display:flex; gap:9px;">
+              <span style="width:20px;height:5px;border-radius:3px;background:#e3ebe8;"></span>
+              <span style="width:20px;height:5px;border-radius:3px;background:#e3ebe8;"></span>
+              <span style="width:26px;height:11px;border-radius:3px;background:#7cb518;"></span>
+            </div>
+          </div>
+          <!-- mini site: hero band -->
+          <div style="position:relative; padding:18px 18px 16px; background:radial-gradient(120% 120% at 85% 10%,#f3fbf6,#ffffff 60%,#f2fafc);">
+            <div style="position:absolute; right:14px; top:14px; width:66px; height:66px; border-radius:12px; background:linear-gradient(150deg,#9bd647,#6fcfeb); box-shadow:0 12px 20px -10px #38a6c466; transform:rotate(-8deg);"></div>
+            <div style="position:absolute; right:44px; top:40px; width:44px; height:44px; border-radius:10px; background:#fff; border:1px solid #dcebe6; box-shadow:0 10px 16px -10px #38a6c455;"></div>
+            <div style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:8px; color:#38a6c4; letter-spacing:.08em;">Digital Transformation</div>
+            <div style="font-family:'Shippori Mincho B1',serif; font-size:15px; font-weight:800; color:#16292b; line-height:1.4; margin-top:5px;">DXで、企業と人に<br>笑顔と驚きを。</div>
+            <div style="display:flex; gap:7px; margin-top:12px;">
+              <span style="height:15px; padding:0 12px; display:flex; align-items:center; border-radius:2px; background:linear-gradient(135deg,#7cb518,#9bd647); font-size:7px; color:#fff;">無料で相談</span>
+              <span style="height:15px; padding:0 10px; display:flex; align-items:center; border-radius:2px; border:1px solid #cdd8d6; font-size:7px; color:#4a5b5b;">サービス</span>
+            </div>
+          </div>
+          <!-- mini site: cards row -->
+          <div style="display:flex; gap:9px; padding:0 18px 16px;">
+            <div style="flex:1; height:58px; border-radius:8px; background:#fff; border:1px solid #eaf2ef; padding:9px; box-shadow:0 8px 16px -12px rgba(40,80,90,.4);">
+              <div style="width:16px;height:16px;border-radius:5px;background:linear-gradient(135deg,#9bd647,#7cb518);"></div>
+              <div style="width:70%;height:5px;border-radius:3px;background:#d7e2df;margin-top:9px;"></div>
+              <div style="width:90%;height:4px;border-radius:3px;background:#e6eeeb;margin-top:5px;"></div>
+            </div>
+            <div style="flex:1; height:58px; border-radius:8px; background:#fff; border:1px solid #eaf2ef; padding:9px; box-shadow:0 8px 16px -12px rgba(40,80,90,.4);">
+              <div style="width:16px;height:16px;border-radius:5px;background:linear-gradient(135deg,#6fcfeb,#38a6c4);"></div>
+              <div style="width:70%;height:5px;border-radius:3px;background:#d7e2df;margin-top:9px;"></div>
+              <div style="width:90%;height:4px;border-radius:3px;background:#e6eeeb;margin-top:5px;"></div>
+            </div>
+            <div style="flex:1; height:58px; border-radius:8px; background:#fff; border:1px solid #eaf2ef; padding:9px; box-shadow:0 8px 16px -12px rgba(40,80,90,.4);">
+              <div style="width:16px;height:16px;border-radius:5px;background:linear-gradient(135deg,#9bd647,#6fcfeb);"></div>
+              <div style="width:70%;height:5px;border-radius:3px;background:#d7e2df;margin-top:9px;"></div>
+              <div style="width:90%;height:4px;border-radius:3px;background:#e6eeeb;margin-top:5px;"></div>
+            </div>
+          </div>
+        </div>
+        <div style="position:absolute; left:8px; top:36px; transform:translateZ(160px); font-family:'Shippori Mincho B1',serif; font-size:13px; color:#5f8a12; background:#fff; border:1px solid #9bd647; padding:7px 14px; border-radius:20px; box-shadow:0 14px 24px -14px #7cb51877;">HP制作</div>
+        <div style="position:absolute; left:420px; top:0; transform:translateZ(200px); font-family:'Shippori Mincho B1',serif; font-size:13px; color:#2b86a0; background:#fff; border:1px solid #6fcfeb; padding:7px 14px; border-radius:20px; box-shadow:0 14px 24px -14px #38a6c477; animation:drift 6s ease-in-out infinite;">アプリ開発</div>
+      </div>
+    </div>
+
+    <div style="position:absolute; left:clamp(24px,5vw,64px); top:190px; z-index:15; max-width:430px;">
+      <div style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:20px; color:#38a6c4; letter-spacing:.04em;">Digital Transformation</div>
+      <h1 style="font-family:'Shippori Mincho B1',serif; font-weight:800; font-size:clamp(38px,4.6vw,58px); line-height:1.34; color:#16292b; margin:14px 0 0; letter-spacing:.01em; text-shadow:0 2px 18px #ffffffcc;">DXで、企業と<br>人に<span style="color:#5f8a12;">笑顔</span>と<span style="color:#2b86a0;">驚き</span>を。</h1>
+      <p style="font-family:'Noto Serif JP',serif; font-size:16px; line-height:2; color:#48595a; margin:26px 0 0; max-width:430px;">HP制作とアプリ開発で、中小企業のデジタル化を一歩先へ。技術で、事業に確かな手応えを。</p>
+      <div style="display:flex; gap:16px; margin-top:34px; flex-wrap:wrap;">
+        <a href="#contact" style="font-size:15px; color:#fff; background:linear-gradient(135deg,#7cb518,#9bd647); padding:15px 34px; border-radius:3px; box-shadow:0 16px 28px -14px #7cb518aa;">無料で相談する</a>
+        <a href="#service" style="font-size:15px; color:#2a3a3a; border:1px solid #cdd8d6; background:#fff; padding:15px 30px; border-radius:3px;">サービスを見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MESSAGE / 理念 ===== -->
+  <section style="padding:clamp(70px,9vw,120px) clamp(24px,5vw,64px); text-align:center; background:#ffffff;">
+    <div style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:16px; color:#38a6c4; letter-spacing:.14em;">Our Philosophy</div>
+    <p style="font-family:'Shippori Mincho B1',serif; font-weight:600; font-size:clamp(24px,3.4vw,40px); line-height:1.9; color:#16292b; max-width:900px; margin:22px auto 0; letter-spacing:.03em; text-wrap:balance;">技術は、誰かの毎日をやさしくするためにある。<br>私たちは<span style="color:#5f8a12;">DX</span>を通じて、企業とそこで働く人に、<br><span style="color:#2b86a0;">笑顔</span>と<span style="color:#5f8a12;">驚き</span>を届けます。</p>
+  </section>
+
+  <!-- ===== SERVICE ===== -->
+  <section id="service" style="padding:clamp(70px,9vw,110px) clamp(24px,5vw,64px); background:linear-gradient(180deg,#f6fbf9,#eff8fb);">
+    <div style="max-width:1180px; margin:0 auto;">
+      <div style="text-align:center; margin-bottom:56px;">
+        <div style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:17px; color:#38a6c4; letter-spacing:.12em;">Service</div>
+        <h2 style="font-family:'Shippori Mincho B1',serif; font-weight:800; font-size:clamp(28px,3.6vw,42px); color:#16292b; margin:10px 0 0; letter-spacing:.04em;">私たちにできること</h2>
+        <p style="font-family:'Noto Serif JP',serif; font-size:15.5px; color:#5a6b6b; margin:18px 0 0; line-height:1.9;">課題の整理から、設計・開発・運用まで。事業に寄り添って伴走します。</p>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:28px;">
+
+        <!-- card: HP制作 -->
+        <div style="position:relative; background:#fff; border:1px solid #e6efec; border-radius:14px; padding:40px 36px; box-shadow:0 30px 60px -46px rgba(30,80,80,.5); overflow:hidden;">
+          <div style="position:absolute; right:-30px; top:-30px; width:130px; height:130px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#eafff2,#9bd64744); filter:blur(2px);"></div>
+          <div style="position:relative; width:58px; height:58px;">
+            <div style="position:absolute; width:38px; height:30px; border-radius:6px; background:linear-gradient(135deg,#9bd647,#7cb518); top:0; left:0;"></div>
+            <div style="position:absolute; width:38px; height:30px; border-radius:6px; background:#fff; border:2px solid #7cb518; bottom:0; right:0;"></div>
+          </div>
+          <h3 style="font-family:'Shippori Mincho B1',serif; font-weight:700; font-size:24px; color:#16292b; margin:24px 0 0;">HP制作</h3>
+          <div style="font-family:'Cormorant Garamond',serif; font-size:13px; color:#7cb518; letter-spacing:.14em; margin-top:4px;">WEBSITE</div>
+          <p style="font-family:'Noto Serif JP',serif; font-size:15px; line-height:2; color:#4a5b5b; margin:18px 0 0;">見て伝わり、成果につながるホームページを。ブランディングからSEO・スマホ最適化まで、目的に合わせて設計します。</p>
+          <ul style="list-style:none; padding:0; margin:22px 0 0; display:flex; flex-direction:column; gap:10px;">
+            <li style="display:flex; gap:10px; align-items:center; font-size:14px; color:#3a4a4a;"><span style="width:7px;height:7px;border-radius:50%;background:#9bd647;"></span>コーポレート／サービスサイト</li>
+            <li style="display:flex; gap:10px; align-items:center; font-size:14px; color:#3a4a4a;"><span style="width:7px;height:7px;border-radius:50%;background:#9bd647;"></span>レスポンシブ・高速表示</li>
+            <li style="display:flex; gap:10px; align-items:center; font-size:14px; color:#3a4a4a;"><span style="width:7px;height:7px;border-radius:50%;background:#9bd647;"></span>更新しやすいCMS構築</li>
+          </ul>
+        </div>
+
+        <!-- card: アプリ開発 -->
+        <div style="position:relative; background:#fff; border:1px solid #e6efec; border-radius:14px; padding:40px 36px; box-shadow:0 30px 60px -46px rgba(30,80,80,.5); overflow:hidden;">
+          <div style="position:absolute; right:-30px; top:-30px; width:130px; height:130px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#e6f7fb,#6fcfeb44); filter:blur(2px);"></div>
+          <div style="position:relative; width:58px; height:58px;">
+            <div style="position:absolute; width:30px; height:46px; border-radius:7px; background:linear-gradient(160deg,#6fcfeb,#38a6c4); top:0; left:0;"></div>
+            <div style="position:absolute; width:30px; height:46px; border-radius:7px; background:#fff; border:2px solid #38a6c4; bottom:0; right:0;"></div>
+          </div>
+          <h3 style="font-family:'Shippori Mincho B1',serif; font-weight:700; font-size:24px; color:#16292b; margin:24px 0 0;">アプリ開発</h3>
+          <div style="font-family:'Cormorant Garamond',serif; font-size:13px; color:#2b86a0; letter-spacing:.14em; margin-top:4px;">APPLICATION</div>
+          <p style="font-family:'Noto Serif JP',serif; font-size:15px; line-height:2; color:#4a5b5b; margin:18px 0 0;">業務を変えるWeb・スマホアプリを。要件定義から実装・保守まで一貫し、現場で本当に使われる仕組みをつくります。</p>
+          <ul style="list-style:none; padding:0; margin:22px 0 0; display:flex; flex-direction:column; gap:10px;">
+            <li style="display:flex; gap:10px; align-items:center; font-size:14px; color:#3a4a4a;"><span style="width:7px;height:7px;border-radius:50%;background:#6fcfeb;"></span>業務システム・社内ツール</li>
+            <li style="display:flex; gap:10px; align-items:center; font-size:14px; color:#3a4a4a;"><span style="width:7px;height:7px;border-radius:50%;background:#6fcfeb;"></span>iOS／Android アプリ</li>
+            <li style="display:flex; gap:10px; align-items:center; font-size:14px; color:#3a4a4a;"><span style="width:7px;height:7px;border-radius:50%;background:#6fcfeb;"></span>既存システムとの連携・自動化</li>
+          </ul>
+        </div>
+
+        <!-- card: DXコンサル -->
+        <div style="position:relative; background:#fff; border:1px solid #e6efec; border-radius:14px; padding:40px 36px; box-shadow:0 30px 60px -46px rgba(30,80,80,.5); overflow:hidden;">
+          <div style="position:absolute; right:-30px; top:-30px; width:130px; height:130px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#f0fff6,#9bd64733,#6fcfeb33); filter:blur(2px);"></div>
+          <div style="position:relative; width:58px; height:58px;">
+            <div style="position:absolute; width:22px; height:22px; border-radius:50%; background:linear-gradient(135deg,#9bd647,#7cb518); top:0; left:0;"></div>
+            <div style="position:absolute; width:22px; height:22px; border-radius:50%; background:linear-gradient(135deg,#6fcfeb,#38a6c4); bottom:0; right:0;"></div>
+            <div style="position:absolute; width:14px; height:14px; border-radius:50%; background:#fff; border:2px solid #7cb518; top:20px; left:20px;"></div>
+          </div>
+          <h3 style="font-family:'Shippori Mincho B1',serif; font-weight:700; font-size:24px; color:#16292b; margin:24px 0 0;">DX伴走支援</h3>
+          <div style="font-family:'Cormorant Garamond',serif; font-size:13px; color:#5f8a12; letter-spacing:.14em; margin-top:4px;">CONSULTING</div>
+          <p style="font-family:'Noto Serif JP',serif; font-size:15px; line-height:2; color:#4a5b5b; margin:18px 0 0;">「何から始めれば」に伴走します。現状分析と優先順位づけで、無理のないデジタル化の一歩目を一緒に設計します。</p>
+          <ul style="list-style:none; padding:0; margin:22px 0 0; display:flex; flex-direction:column; gap:10px;">
+            <li style="display:flex; gap:10px; align-items:center; font-size:14px; color:#3a4a4a;"><span style="width:7px;height:7px;border-radius:50%;background:#9bd647;"></span>業務課題のヒアリング・整理</li>
+            <li style="display:flex; gap:10px; align-items:center; font-size:14px; color:#3a4a4a;"><span style="width:7px;height:7px;border-radius:50%;background:#6fcfeb;"></span>ツール選定・導入支援</li>
+            <li style="display:flex; gap:10px; align-items:center; font-size:14px; color:#3a4a4a;"><span style="width:7px;height:7px;border-radius:50%;background:#9bd647;"></span>公開後の運用・改善サポート</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" style="position:relative; padding:clamp(70px,9vw,120px) clamp(24px,5vw,64px); background:radial-gradient(120% 120% at 82% 12%,#f3fbf6,#ffffff 45%,#eef8fb); overflow:hidden;">
+    <div style="position:absolute; right:-60px; top:60px; width:220px; height:220px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#eafff2,#9bd64733,transparent); filter:blur(4px);"></div>
+    <div style="position:absolute; left:-50px; bottom:40px; width:180px; height:180px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#e6f7fb,#6fcfeb33,transparent); filter:blur(4px);"></div>
+
+    <div style="position:relative; max-width:720px; margin:0 auto;">
+      <div style="text-align:center; margin-bottom:44px;">
+        <div style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:17px; color:#38a6c4; letter-spacing:.12em;">Contact</div>
+        <h2 style="font-family:'Shippori Mincho B1',serif; font-weight:800; font-size:clamp(28px,3.6vw,42px); color:#16292b; margin:10px 0 0; letter-spacing:.04em;">お問い合わせ</h2>
+        <p style="font-family:'Noto Serif JP',serif; font-size:15px; color:#5a6b6b; margin:18px 0 0; line-height:1.9;">ご相談は無料です。どんな小さなことでも、お気軽にどうぞ。<br>順次ご返信します（お返事に数日いただく場合があります）。</p>
+      </div>
+
+      <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#fff; border:1px solid #9bd647; border-radius:14px; padding:56px 40px; text-align:center; box-shadow:0 30px 60px -50px rgba(30,80,80,.5);">
+          <div style="width:64px; height:64px; margin:0 auto; border-radius:50%; background:linear-gradient(135deg,#9bd647,#7cb518); display:flex; align-items:center; justify-content:center;">
+            <span style="color:#fff; font-size:30px; line-height:1;">✓</span>
+          </div>
+          <h3 style="font-family:'Shippori Mincho B1',serif; font-size:24px; color:#16292b; margin:22px 0 0;">送信ありがとうございました</h3>
+          <p style="font-family:'Noto Serif JP',serif; font-size:15px; color:#5a6b6b; margin:14px 0 0; line-height:1.9;">内容を確認のうえ、担当者よりご連絡いたします。</p>
+          <button onClick="{{ reset }}" style="margin-top:26px; font-family:'Zen Kaku Gothic New',sans-serif; font-size:14px; color:#2b86a0; background:none; border:1px solid #cdd8d6; padding:11px 26px; border-radius:3px; cursor:pointer;">続けて入力する</button>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+        <form onSubmit="{{ submit }}" style="background:#fff; border:1px solid #e6efec; border-radius:14px; padding:clamp(28px,4vw,44px); box-shadow:0 30px 60px -50px rgba(30,80,80,.5); display:flex; flex-direction:column; gap:22px;">
+          <div style="display:flex; gap:20px; flex-wrap:wrap;">
+            <label style="flex:1; min-width:220px; display:flex; flex-direction:column; gap:8px;">
+              <span style="font-size:13.5px; color:#3a4a4a;">お名前 <span style="color:#c0392b;">*</span></span>
+              <input name="name" type="text" placeholder="山田 太郎" style="font-family:inherit; font-size:15px; padding:13px 14px; border:1px solid #d6e0dd; border-radius:4px; background:#fbfdfc; color:#16292b; outline:none;" style-focus="border-color:#7cb518; background:#fff;">
+            </label>
+            <label style="flex:1; min-width:220px; display:flex; flex-direction:column; gap:8px;">
+              <span style="font-size:13.5px; color:#3a4a4a;">会社名</span>
+              <input name="company" type="text" placeholder="株式会社〇〇" style="font-family:inherit; font-size:15px; padding:13px 14px; border:1px solid #d6e0dd; border-radius:4px; background:#fbfdfc; color:#16292b; outline:none;" style-focus="border-color:#7cb518; background:#fff;">
+            </label>
+          </div>
+          <label style="display:flex; flex-direction:column; gap:8px;">
+            <span style="font-size:13.5px; color:#3a4a4a;">メールアドレス <span style="color:#c0392b;">*</span></span>
+            <input name="email" type="email" placeholder="example@company.co.jp" style="font-family:inherit; font-size:15px; padding:13px 14px; border:1px solid #d6e0dd; border-radius:4px; background:#fbfdfc; color:#16292b; outline:none;" style-focus="border-color:#7cb518; background:#fff;">
+          </label>
+          <label style="display:flex; flex-direction:column; gap:8px;">
+            <span style="font-size:13.5px; color:#3a4a4a;">ご相談の種類</span>
+            <select name="topic" style="font-family:inherit; font-size:15px; padding:13px 14px; border:1px solid #d6e0dd; border-radius:4px; background:#fbfdfc; color:#16292b; outline:none;" style-focus="border-color:#7cb518; background:#fff;">
+              <option>HP制作について</option>
+              <option>アプリ開発について</option>
+              <option>DX・業務効率化の相談</option>
+              <option>その他</option>
+            </select>
+          </label>
+          <label style="display:flex; flex-direction:column; gap:8px;">
+            <span style="font-size:13.5px; color:#3a4a4a;">お問い合わせ内容 <span style="color:#c0392b;">*</span></span>
+            <textarea name="message" rows="5" placeholder="ご相談内容をご記入ください" style="font-family:inherit; font-size:15px; padding:13px 14px; border:1px solid #d6e0dd; border-radius:4px; background:#fbfdfc; color:#16292b; outline:none; resize:vertical;" style-focus="border-color:#7cb518; background:#fff;"></textarea>
+          </label>
+          <sc-if value="{{ error }}" hint-placeholder-val="{{ false }}">
+            <div style="font-size:13.5px; color:#c0392b; background:#fdeceb; border:1px solid #f5c6c2; border-radius:4px; padding:11px 14px;">{{ error }}</div>
+          </sc-if>
+          <button type="submit" style="font-family:'Zen Kaku Gothic New',sans-serif; font-size:16px; color:#fff; background:linear-gradient(135deg,#7cb518,#9bd647); border:none; padding:17px; border-radius:4px; cursor:pointer; box-shadow:0 16px 28px -14px #7cb518aa; letter-spacing:.06em;" style-hover="filter:brightness(1.04);">この内容で送信する</button>
+          <p style="font-size:12px; color:#8a9997; text-align:center; margin:0; line-height:1.7;">送信いただいた個人情報は、お問い合わせ対応の目的にのみ利用します。</p>
+        </form>
+      </sc-if>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer style="background:#16292b; color:#c9d6d4; padding:clamp(50px,6vw,72px) clamp(24px,5vw,64px) 40px;">
+    <div style="max-width:1180px; margin:0 auto; display:flex; flex-wrap:wrap; gap:40px; justify-content:space-between; align-items:flex-start;">
+      <div>
+        <div style="display:flex; align-items:center; gap:12px;">
+          <div style="position:relative; width:26px; height:26px;">
+            <div style="position:absolute; width:18px; height:18px; border-radius:5px; background:#9bd647; top:0; left:0;"></div>
+            <div style="position:absolute; width:18px; height:18px; border-radius:5px; background:#6fcfeb; bottom:0; right:0; mix-blend-mode:screen;"></div>
+          </div>
+          <div>
+            <div style="font-family:'Shippori Mincho B1',serif; font-size:17px; font-weight:700; color:#fff; letter-spacing:.06em;">長谷川開発</div>
+            <div style="font-family:'Cormorant Garamond',serif; font-size:9px; letter-spacing:.34em; color:#8fa; text-transform:uppercase; opacity:.7;">Hasegawa Dev</div>
+          </div>
+        </div>
+        <p style="font-family:'Noto Serif JP',serif; font-size:13px; line-height:1.9; color:#9db0ad; margin:18px 0 0; max-width:300px;">DXで、企業と人に笑顔と驚きを。HP制作とアプリ開発で中小企業のデジタル化を支えます。</p>
+      </div>
+      <div style="display:flex; gap:56px; flex-wrap:wrap;">
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:12px; letter-spacing:.2em; color:#6f8380; text-transform:uppercase;">Menu</div>
+          <a href="#service" style="color:#c9d6d4; font-size:13.5px;">サービス</a>
+          <a href="#contact" style="color:#c9d6d4; font-size:13.5px;">お問い合わせ</a>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:12px; letter-spacing:.2em; color:#6f8380; text-transform:uppercase;">Contact</div>
+          <span style="font-size:13.5px; color:#c9d6d4;">hasegawakaihatu@gmail.com</span>
+        </div>
+      </div>
+    </div>
+    <div style="max-width:1180px; margin:44px auto 0; padding-top:24px; border-top:1px solid #2c4042; font-family:'Cormorant Garamond',serif; font-size:12px; letter-spacing:.08em; color:#6f8380;">© 2026 Hasegawa Dev. All rights reserved.</div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { sent: false, error: "" };
+
+  renderVals() {
+    const submit = (e) => {
+      e.preventDefault();
+      const f = e.target;
+      const name = f.name.value.trim();
+      const email = f.email.value.trim();
+      const message = f.message.value.trim();
+      if (!name || !email || !message) {
+        this.setState({ error: "お名前・メールアドレス・お問い合わせ内容は必須です。" });
+        return;
+      }
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+        this.setState({ error: "メールアドレスの形式をご確認ください。" });
+        return;
+      }
+      this.setState({ error: "", sent: true });
+    };
+    const reset = () => this.setState({ sent: false, error: "" });
+
+    return {
+      sent: this.state.sent,
+      notSent: !this.state.sent,
+      error: this.state.error,
+      submit, reset,
+      flow: [
+        { no: "01", title: "お問い合わせ", desc: "フォームよりお気軽にご連絡ください。まずは現状をお聞かせください。" },
+        { no: "02", title: "ヒアリング", desc: "課題・ご要望を丁寧に伺い、最適な進め方をご提案します。" },
+        { no: "03", title: "設計・開発", desc: "要件をもとに設計し、こまめに共有しながら形にしていきます。" },
+        { no: "04", title: "公開・運用", desc: "リリース後も改善と保守で、長く伴走します。" }
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>

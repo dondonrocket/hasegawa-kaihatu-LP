@@ -1,0 +1,212 @@
+.section {
+  position: relative;
+  padding: clamp(70px, 9vw, 120px) clamp(24px, 5vw, 64px);
+  background: radial-gradient(120% 120% at 82% 12%, #f3fbf6, #ffffff 45%, #eef8fb);
+  overflow: hidden;
+}
+
+.blobLime {
+  position: absolute;
+  right: -60px;
+  top: 60px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #eafff2, #9bd64733, transparent);
+  filter: blur(4px);
+}
+
+.blobSky {
+  position: absolute;
+  left: -50px;
+  bottom: 40px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #e6f7fb, #6fcfeb33, transparent);
+  filter: blur(4px);
+}
+
+.container {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 44px;
+}
+
+.label {
+  font-family: var(--font-cormorant);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--color-sky-dark);
+  letter-spacing: 0.12em;
+}
+
+.h2 {
+  font-family: var(--font-mincho);
+  font-weight: 800;
+  font-size: clamp(28px, 3.6vw, 42px);
+  color: var(--color-text);
+  margin: 10px 0 0;
+  letter-spacing: 0.04em;
+}
+
+.lead {
+  font-family: var(--font-serif-body);
+  font-size: 15px;
+  color: var(--color-text-body-3);
+  margin: 18px 0 0;
+  line-height: 1.9;
+}
+
+.form {
+  background: #ffffff;
+  border: 1px solid var(--color-border-1);
+  border-radius: 14px;
+  padding: clamp(28px, 4vw, 44px);
+  box-shadow: 0 30px 60px -50px rgba(30, 80, 80, 0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.field {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fieldFull {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fieldLabel {
+  font-size: 13.5px;
+  color: var(--color-text-nav);
+}
+
+.required {
+  color: var(--color-error-text);
+}
+
+.input {
+  font-family: inherit;
+  font-size: 15px;
+  padding: 13px 14px;
+  border: 1px solid var(--color-border-input);
+  border-radius: 4px;
+  background: var(--color-input-bg);
+  color: var(--color-text);
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.input:focus {
+  border-color: var(--color-lime-dark);
+  background: #ffffff;
+}
+
+.textarea {
+  resize: vertical;
+}
+
+.error {
+  font-size: 13.5px;
+  color: var(--color-error-text);
+  background: var(--color-error-bg);
+  border: 1px solid var(--color-error-border);
+  border-radius: 4px;
+  padding: 11px 14px;
+}
+
+.submitButton {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--color-lime-dark), var(--color-lime-light));
+  border: none;
+  padding: 17px;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 16px 28px -14px #7cb518aa;
+  letter-spacing: 0.06em;
+}
+
+.submitButton:hover {
+  filter: brightness(1.04);
+}
+
+.note {
+  font-size: 12px;
+  color: #8a9997;
+  text-align: center;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.thanksCard {
+  background: #ffffff;
+  border: 1px solid var(--color-lime-light);
+  border-radius: 14px;
+  padding: 56px 40px;
+  text-align: center;
+  box-shadow: 0 30px 60px -50px rgba(30, 80, 80, 0.5);
+}
+
+.checkCircle {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-lime-light), var(--color-lime-dark));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkMark {
+  color: #ffffff;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.thanksTitle {
+  font-family: var(--font-mincho);
+  font-size: 24px;
+  color: var(--color-text);
+  margin: 22px 0 0;
+}
+
+.thanksBody {
+  font-family: var(--font-serif-body);
+  font-size: 15px;
+  color: var(--color-text-body-3);
+  margin: 14px 0 0;
+  line-height: 1.9;
+}
+
+.resetButton {
+  margin-top: 26px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--color-sky-text);
+  background: none;
+  border: 1px solid #cdd8d6;
+  padding: 11px 26px;
+  border-radius: 3px;
+  cursor: pointer;
+}

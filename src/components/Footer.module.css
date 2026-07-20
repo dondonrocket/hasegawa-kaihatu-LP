@@ -1,0 +1,88 @@
+.footer {
+  background: var(--color-footer-bg);
+  color: var(--color-footer-text);
+  padding: clamp(50px, 6vw, 72px) clamp(24px, 5vw, 64px) 40px;
+}
+
+.inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brandName {
+  font-family: var(--font-mincho);
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.06em;
+}
+
+.brandEn {
+  font-family: var(--font-cormorant);
+  font-size: 9px;
+  letter-spacing: 0.34em;
+  color: #8fa;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.description {
+  font-family: var(--font-serif-body);
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--color-footer-text-muted);
+  margin: 18px 0 0;
+  max-width: 300px;
+}
+
+.columns {
+  display: flex;
+  gap: 56px;
+  flex-wrap: wrap;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.columnLabel {
+  font-family: var(--font-cormorant);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: #6f8380;
+  text-transform: uppercase;
+}
+
+.columnLink {
+  color: var(--color-footer-text);
+  font-size: 13.5px;
+}
+
+.columnText {
+  font-size: 13.5px;
+  color: var(--color-footer-text);
+}
+
+.copyright {
+  max-width: 1180px;
+  margin: 44px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid #2c4042;
+  font-family: var(--font-cormorant);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: #6f8380;
+}

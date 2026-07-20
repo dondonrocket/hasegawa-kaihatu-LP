@@ -1,0 +1,33 @@
+.section {
+  padding: clamp(70px, 9vw, 120px) clamp(24px, 5vw, 64px);
+  text-align: center;
+  background: #ffffff;
+}
+
+.label {
+  font-family: var(--font-cormorant);
+  font-style: italic;
+  font-size: 16px;
+  color: var(--color-sky-dark);
+  letter-spacing: 0.14em;
+}
+
+.copy {
+  font-family: var(--font-mincho);
+  font-weight: 600;
+  font-size: clamp(24px, 3.4vw, 40px);
+  line-height: 1.9;
+  color: var(--color-text);
+  max-width: 900px;
+  margin: 22px auto 0;
+  letter-spacing: 0.03em;
+  text-wrap: balance;
+}
+
+.limeText {
+  color: var(--color-lime-text);
+}
+
+.skyText {
+  color: var(--color-sky-text);
+}

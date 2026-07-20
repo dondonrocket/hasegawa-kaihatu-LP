@@ -1,0 +1,117 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 760px;
+  background: radial-gradient(
+    120% 120% at 78% 18%,
+    #f3fbf6 0%,
+    #ffffff 42%,
+    #f4fafc 100%
+  );
+  overflow: hidden;
+}
+
+.grid {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(#1b2a2c07 1px, transparent 1px),
+    linear-gradient(90deg, #1b2a2c07 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.textBlock {
+  position: absolute;
+  left: clamp(24px, 5vw, 64px);
+  top: 190px;
+  z-index: 15;
+  max-width: 430px;
+}
+
+.label {
+  font-family: var(--font-cormorant);
+  font-style: italic;
+  font-size: 20px;
+  color: var(--color-sky-dark);
+  letter-spacing: 0.04em;
+}
+
+.heading {
+  font-family: var(--font-mincho);
+  font-weight: 800;
+  font-size: clamp(38px, 4.6vw, 58px);
+  line-height: 1.34;
+  color: var(--color-text);
+  margin: 14px 0 0;
+  letter-spacing: 0.01em;
+  text-shadow: 0 2px 18px #ffffffcc;
+}
+
+.limeText {
+  color: var(--color-lime-text);
+}
+
+.skyText {
+  color: var(--color-sky-text);
+}
+
+.body {
+  font-family: var(--font-serif-body);
+  font-size: 16px;
+  line-height: 2;
+  color: var(--color-text-body-2);
+  margin: 26px 0 0;
+  max-width: 430px;
+}
+
+.ctas {
+  display: flex;
+  gap: 16px;
+  margin-top: 34px;
+  flex-wrap: wrap;
+}
+
+.ctaPrimary {
+  font-size: 15px;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--color-lime-dark), var(--color-lime-light));
+  padding: 15px 34px;
+  border-radius: 3px;
+  box-shadow: 0 16px 28px -14px #7cb518aa;
+}
+
+.ctaPrimary:hover {
+  opacity: 1;
+  filter: brightness(1.04);
+}
+
+.ctaSecondary {
+  font-size: 15px;
+  color: #2a3a3a;
+  border: 1px solid #cdd8d6;
+  background: #ffffff;
+  padding: 15px 30px;
+  border-radius: 3px;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    height: auto;
+    padding-bottom: 60px;
+  }
+
+  .textBlock {
+    position: static;
+    max-width: 100%;
+    padding: 120px 24px 0;
+  }
+
+  .body {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .textBlock {
+    padding-top: 90px;
+  }
+}
